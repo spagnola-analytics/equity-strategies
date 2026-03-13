@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+*.log
+venv/
+.venv/
+.DS_Store
+*.parquet
+bar_cache/
+data/
